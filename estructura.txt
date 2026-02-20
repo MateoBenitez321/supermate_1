@@ -1,0 +1,7 @@
+juego/
+│
+├── app.py
+├── templates/
+│   ├── index.html
+│   ├── juego.html
+│   └── final.html
